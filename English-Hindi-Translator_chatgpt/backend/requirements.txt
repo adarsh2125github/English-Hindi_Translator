@@ -1,6 +1,0 @@
-fastapi
-uvicorn
-requests
-gtts
-python-multipart
-deep-translator
